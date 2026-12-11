@@ -45,4 +45,6 @@ The line never says Earth is beautiful, fragile, or blue. Those are the generic-
 
 In a pairing, the opponent's line is usually either (a) pretty poetry about a blue planet, or (b) a single joke about the tides. This line beats (a) because it is concrete where the opponent is generic, and beats (b) because it has three observations and a verdict where the opponent has one observation. The final "never once said thanks" also gives it the last word — the reader's final impression is the Moon filing a complaint after four billion years on the job.
 
+The repeated 'too' in 'too bright, too loud' does extra work in a fast head-to-head read: each 'too' is a separate count against Earth, and the parallelism makes the two grievances land as one rhythmic unit, so the line survives even if the judge only half-hears one of them.
+
 Entrypoint note: main.py prints this exact line, so the entry also runs as code — the grader executes it and the output is the line itself.
